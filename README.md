@@ -7,7 +7,7 @@ I care a lot about evaluation and like to back design decisions with numbers.
 ### Stack
 
 **Languages:** Python · TypeScript · C# · SQL<br>
-**AI:** LangChain · RAG · Embeddings · Gemini · OpenAI · LLM evals<br>
+**AI:** LangChain · LangGraph · RAG · Embeddings · Gemini · OpenAI · LLM evals<br>
 **Backend:** FastAPI · Django REST Framework · .NET<br>
 **Frontend:** Angular · Next.js<br>
 **Databases:** PostgreSQL · pgvector · SQL Server<br>
