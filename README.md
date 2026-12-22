@@ -6,7 +6,7 @@ AI Engineer from Santa Cruz, Bolivia. I build LLM applications with Python and T
 
 I care a lot about evaluation and like to back design decisions with numbers.
 
-### Projects
+### What I've been building
 
 - **[FeltList](https://github.com/sebastianmlz/feltlist-agent)** (in progress): an agentic workflow that turns a mood into a playlist. Gemini proposes the songs and the code checks that they exist on Deezer or iTunes. Built with LangGraph and NestJS.
 - **[living-docs-rag](https://github.com/sebastianmlz/living-docs-rag)**: answers questions about the FastAPI docs and cites the section each answer comes from. It has its own evaluation set for search and answers. You can [try it here](https://living-docs-rag-web.vercel.app).
