@@ -1,6 +1,6 @@
 ## Hi, I'm Sebastián
 
-<img src="assets/rainy-train-desk.svg" width="390" align="right" alt="Illustration of someone with headphones writing code on a laptop, on a train on a rainy day">
+<img src="assets/rainy-train-ride.svg" width="390" align="right" alt="Illustration of someone with headphones writing code on a laptop, on a train on a rainy day">
 
 AI Engineer from Santa Cruz, Bolivia. I build LLM applications with Python and TypeScript: agentic workflows, RAG systems and document extraction, plus the APIs and web apps around them.
 
